@@ -116,3 +116,6 @@ elif opcion == "2":
 # Si la opción inicial no es válida
 else:
     print("Opción no válida. Debes seleccionar 1 o 2.")
+    # Fin del programa
+    # print("Gracias por usar el sistema de recomendación CineMax v2. ¡Hasta luego!")
+    #Hector Ivan Amado Betancur y Juan sebastian Angel Panche
